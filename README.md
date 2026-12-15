@@ -20,12 +20,14 @@ Python · FastAPI · Django REST · Flask · PySpark · SQL · PostgreSQL · Big
 GCP · AWS (S3, Athena, CloudWatch) · Azure · RAG · LLMs · LangGraph
 
 ## Projetos em destaque
-- [Pipeline_RAG](https://github.com/Carmonaag/Pipeline_RAG) — RAG com Streamlit, Qdrant e Llama 3
-- [Pipeline_ETL_Big_Data](https://github.com/Carmonaag/Pipeline_ETL_Big_Data) — Airflow + PySpark + BigQuery
-- [portifolio-ia-deteccao-fraude](https://github.com/Carmonaag/portifolio-ia-deteccao-fraude) — score de fraude explicável + FastAPI
-- [API_de_Recomendacao_com_Machine_Learning](https://github.com/Carmonaag/API_de_Recomendacao_com_Machine_Learning) — recomendação híbrida FastAPI/scikit-learn
-- [Dashboard_Analitico_de_Vendas](https://github.com/Carmonaag/Dashboard_Analitico_de_Vendas) — dashboard analítico Plotly/Dash
-- [Portfolio](https://github.com/Carmonaag/Portfolio) — visão geral dos projetos
+- [Pipeline_RAG](https://github.com/Carmonaag/Pipeline_RAG) — RAG multimodal com Streamlit, Qdrant, FastEmbed e Llama 3 (Groq)
+- [Pipeline_ETL_Big_Data](https://github.com/Carmonaag/Pipeline_ETL_Big_Data) — orquestração Airflow + PySpark + BigQuery
+- [portfolio-ia-deteccao-fraude](https://github.com/Carmonaag/portfolio-ia-deteccao-fraude) — score de fraude explicável, validação estrita e lote via FastAPI
+- [API_de_Recomendacao_com_Machine_Learning](https://github.com/Carmonaag/API_de_Recomendacao_com_Machine_Learning) — recomendação híbrida FastAPI/scikit-learn com cache Redis e predição em lote
+- [Dashboard_Analitico_de_Vendas](https://github.com/Carmonaag/Dashboard_Analitico_de_Vendas) — dashboard analítico Plotly/Dash com KPIs, previsão e exportação Excel
+- [calculadora-financeira](https://github.com/Carmonaag/calculadora-financeira) — calculadora de independência financeira PWA com simulação de cenários
+- [Python-Flet](https://github.com/Carmonaag/Python-Flet) — aplicativo multiplataforma noteX com Flet e SQLite
+- [Portfolio](https://github.com/Carmonaag/Portfolio) — aplicação Streamlit com experiência, formação e portfólio interativo
 
 ## Formação
 Pós em IA/ML (XP Educação/IGTI) · MBA Data Science & Big Data · Pós Big Data · ADS (UNISA) · Azure DP-900
